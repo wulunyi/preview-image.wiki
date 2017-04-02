@@ -7,21 +7,19 @@
 ## 安装
 
 ```shell
-  npm install image-preview --save-dev
+  npm install preview-image --save-dev
 ```
 
 ## 使用
 ```javascript
-  var ImagePreview = require("image-preview");
-  var imagePreview = new ImagePreview( element, {
-    imageSrc: 'http://xxx.com/xxx.png', // 图片地址
-    rotatable: false, // 是否开启旋转
-    doubleZoom: 2, // 双击缩放
-    maxZoom: 4, // 最大缩放
-    minZoom: 1, // 最小缩放
+  var PreviewImage = require("preview-image");
+  var previewImage = new ImagePreview( element, http://xxx.com/xxx.png, {
+    doubleZoom: 2, // 双击缩放比
+    maxZoom: 4, // 最大缩放比
+    minZoom: 1, // 最小缩放比
     longPressDownload: false, // 是否长按下载图片
     angled: 45, // 初始旋转角度
-    soft: true // 边界是否开启过渡动画
+    soft: true, // 边界是否开启过渡动画
   });
   
   imagePreview.start();
