@@ -27,9 +27,11 @@
     err: null, // 图片加载失败回调 default null
   }
 
+  var element = document.getElementsByClassName('context')[0];
+
   var previewImage = new ImagePreview( 
     element, // 上下文元素（图片显示容器）
-    http://xxx.com/xxx.png, // 图片地址
+    'http://xxx.com/xxx.png', // 图片地址
     options // 配置选项
   });
   
@@ -38,6 +40,7 @@
 
 ## API
 
-### start()
+### show()
 ### bind()
 ### unbind()
+### reset()
