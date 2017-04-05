@@ -29,22 +29,25 @@
 
   var element = document.getElementsByClassName('context')[0];
 
-  var previewImage = new ImagePreview( 
+  var previewImage = new PreviewImage( 
     element, // 上下文元素（图片显示容器）
     'http://xxx.com/xxx.png', // 图片地址
     options // 配置选项
   });
   
-  imagePreview.show();
+  previewImage.show();
 ```
 
 ## API
 
 ### show()
-开始渲染（重复掉用，相当于掉用 bind()）
+开始渲染（重复调用，相当于掉用 bind()）
+
 ### bind()
-开始事件绑定
+开启事件
+
 ### unbind()
-关闭时间绑定
+关闭事件
+
 ### reset()
 重置为初始状态
